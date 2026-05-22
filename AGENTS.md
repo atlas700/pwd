@@ -24,7 +24,7 @@ Build a web app that converts PDF files into editable Word documents (`.docx`) u
 ### Core Features
 
 - [x] Project setup
-- [ ] Database schema
+- [x] Database schema
 - [ ] PDF upload
 - [ ] File validation
 - [ ] Conversion queue
