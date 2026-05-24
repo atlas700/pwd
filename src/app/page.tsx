@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { GoogleAuthControls } from "@/components/auth/google-auth-controls";
 
 const flow = [
   { label: "upload", detail: "Drop in a PDF" },
@@ -58,13 +59,16 @@ export default function Home() {
               </div>
             </div>
 
-            <div id="upload" className="flex flex-col gap-3 sm:flex-row">
-              <Button size="lg" asChild >
-                <a href="#preview">Convert a PDF</a>
-              </Button>
-              <Button variant="outline" size="lg" asChild>
-                <a href="#flow">See how it works</a>
-              </Button>
+            <div id="upload" className="flex flex-col gap-3">
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <Button size="lg" asChild >
+                  <a href="#preview">Convert a PDF</a>
+                </Button>
+                <Button variant="outline" size="lg" asChild>
+                  <a href="#flow">See how it works</a>
+                </Button>
+              </div>
+              <GoogleAuthControls />
             </div>
 
             <div id="flow" className="grid gap-3 sm:grid-cols-3">
